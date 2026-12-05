@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · mohamedb0</sub></p>
 <h1>Mohamed Bouada</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Data scientist & Ai engineer</h2>
 <p>Data engineering, Ai and data science learning</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
